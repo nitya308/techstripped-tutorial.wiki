@@ -1,20 +1,32 @@
 Let's talk about StyleSheets and how to make elements in a screen look the way you want them to!
 
-There are different types of styles. Let's break them down here:
+[Here's](https://snack.expo.dev/@nitya308/styling-tutorial) the same basic app with some styling added to it!
+
+I'll break down the different types of styles used in it in this section
 
 # Colors
 
+You can apply colors to different elements on your screens. You can specify basic colors in words- 'red', 'blue', 'green' etc or use hex codes which are 6 digit codes that represent a color. You can generate them [here](https://htmlcolorcodes.com/).
+
 ## Background Color
+This changes the entire background color of a box
 ```
 backgroundColor: 'red',
 ```
 
 ## Color (text color)
+This changes the color of any text inside a given element. Best used within `<Text>` components.
 ```
 color: 'white',
 ```
 
 ## Border Color
+This changes the color of a border of a box.
 ```
 borderColor: 'black'
+```
+This is usually used in conjunction with `borderWidth:` because by default, any box has a border width of 0. This means that the border is invisible. In our example we have:
+```
+borderWidth: 4,
+borderColor: '#20232a', // this is a hex code for a shade of blue
 ```
