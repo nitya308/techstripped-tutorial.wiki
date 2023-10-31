@@ -22,7 +22,7 @@ React Native works on a components system! This means that there is a library of
 
 Let's go over them!
 
-# View
+## View
 These are the most fundamental component for building an app. Think of a view as a box! It can have anything else inside it, more boxes, text or anything else!
 ```
 <View>
@@ -30,13 +30,13 @@ These are the most fundamental component for building an app. Think of a view as
 </View>
 ```
 
-# Text
+## Text
 This is something that holds any text inside it. The syntax is:
 ```
 <Text>Hello, world!</Text>
 ```
 
-# Stylesheet
+## Stylesheet
 A style sheet helps us add styling to any another components. The syntax is:
 ```
 const styles = StyleSheet.create({
