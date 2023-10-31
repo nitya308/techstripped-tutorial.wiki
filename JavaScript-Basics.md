@@ -27,7 +27,7 @@ This defines a function as a constant so you can pass it around and give it to o
 ```
 sayHello2("Nitya")
 ```
-Here's a link where you can practice writing some functions! Click on `console' at the bottom of the website to see the output.
+[Here's a link](https://codepen.io/Nitya-3908/pen/zYeqJGN) where you can practice writing some functions! Click on `console' at the bottom of the website to see the output.
 
 ### Exercise!
 
@@ -65,7 +65,7 @@ OR
 ```
 console.log(bar['name']).
 ```
-**Play around with this codepen**! Create some objects and print their properties.
+**Play around with [this codepen](https://codepen.io/Nitya-3908/pen/XWOdxax)*! Create some objects and print their properties.
 
 ## Some special functions
 
@@ -108,7 +108,7 @@ Each time, this function is called with a different fruit as map loops over the 
 
 ### Practice and more examples
 
-Here's a link with some examples. Practice with this and make sure you're confortable looping over arrays.
+[Here's](https://codepen.io/Nitya-3908/pen/rNPeqYZ) a link with some examples. Practice with this and make sure you're confortable looping over arrays.
 
 This even works with arrays of objects! For example:
 ```
