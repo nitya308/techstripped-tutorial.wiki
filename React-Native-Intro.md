@@ -68,6 +68,8 @@ Now you can give `style1` to one component and `style2` to a different component
 To give a style to a component we use the following syntax: `style={styles.style1}`. 
 
 For example, in our basic app we write `<View style={styles.container}` to apply the style name `container` to the given View box. Now the box takes on all the properties defined in `styles.container`. If we say that the background color of `container` should be blue, the View box will have a blue color.
+<img width="300" alt="Screen Shot 2023-10-30 at 10 41 13 PM" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/d8f3ad58-1c19-4e71-815a-2ea7bbcc448d">
+
 
 # Next module
 
