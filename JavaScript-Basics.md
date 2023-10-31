@@ -1,19 +1,6 @@
-# Welcome to the techstripped tutorial!
+# JavaScript Basics
 
-For our projects in this program we'll be working in [React Native](https://reactnative.dev/)
-
-<p align="center">
-<img width="800" alt="Screen Shot 2023-10-30 at 6 40 21 PM" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/4617e6b1-738d-410f-95fb-01291d7ce01b">
-</p>
-
-React Native is an exciting framework that enables developers to mobile applications using _JavaScript_ also known as _JS_. 
-The web version of this is called React. The concepts are similar across both so after learning one framework, you should be able to use the other one with some more knowledge!
-
-Before diving into React Native, let's learn about some **JavaScript basics**. This is the language we'll be using to code in. It's quite similar to Python, Java and other object oriented languages and most concepts translate!
-
-## JavaScript Basics
-
-### Functions in JavaScript
+## Functions in JavaScript
 
 Here's an example of a function in JavaScript
 
@@ -53,7 +40,7 @@ In the same link, write a few additional basic functions _(in both syntaxes)_!
 
 Here are some solutions you should look at when you're done!
 
-### Objects in JS
+## Objects in JS
 EVERYTHING in JavaScript is an Object
 Objects are basically dictionaries of key-value pairs called properties. A key value pair for example would be:
 ```
@@ -82,7 +69,7 @@ console.log(bar['name']).
 ```
 **Play around with this codepen**! Create some objects and print their properties.
 
-### Some special functions
+## Some special functions
 
 There are some really cool special functions in JS that we use a lot.
 
