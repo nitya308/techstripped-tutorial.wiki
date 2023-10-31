@@ -43,9 +43,9 @@ Similarly, this also uses tags. `<Text>` is the opening tag and `</Text>` is the
 
 Often times, we'll put text inside of a view box. For example in our [basic app](https://snack.expo.dev/@nitya308/basic-app-1) we have,
 ```
-    <View>
-      <Text>Hello, world!</Text>
-    </View>
+<View>
+  <Text>Hello, world!</Text>
+</View>
 ```
 
 
@@ -62,3 +62,12 @@ const styles = StyleSheet.create({
 })
 ```
 Now you can give `style1` to one component and `style2` to a different component.
+
+To give a style to a component we use the following syntax: `style={styles.style1}`. 
+
+For example, in our basic app we write `<View style={styles.container}` to apply the style of container to the View box.
+
+# Styling
+
+Now let's go into some detail on what these styles are!
+
