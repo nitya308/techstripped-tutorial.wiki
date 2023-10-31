@@ -16,7 +16,7 @@ For this tutorial we'll work with just this one screen. Let's go over the elemen
 
 React Native works on a components system! This means that there is a library of UI components (boxes, text boxes) etc available to you to use. Think of these components as different types of bricks available to you to build a building.
 
-[Here](https://reactnative.dev/docs/components-and-apis#basic-components) are some common components used in React Native
+[Here](https://reactnative.dev/docs/components-and-apis#basic-components) are some common components used in React Native.
 
 <img width="500" alt="Screen Shot 2023-10-30 at 10 18 03 PM" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/4ed50b0c-ff0f-4965-abfc-c950a9d327ff">
 
