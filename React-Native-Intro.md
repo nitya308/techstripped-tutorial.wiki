@@ -71,5 +71,5 @@ For example, in our basic app we write `<View style={styles.container}` to apply
 
 # Next module
 
-You might be wondering what the styles in container actually mean. What is `flex'? And what is `align center`? In the next module let's go into more detail on styling and how we apply it!
+You might be wondering what the styles in container actually mean. What is `flex`? And what is `align center`? In the next module let's go into more detail on styling and how we apply it!
 
