@@ -50,7 +50,9 @@ Often times, we'll put text inside of a view box. For example in our [basic app]
 
 
 ## Stylesheet
-A style sheet helps us add styling to any another components. The syntax is:
+A style sheet helps us add styling to any another components. Styles are anything that dictate how components should look. It can be a background color, font size, placement on the page (left/right/center) and more.
+
+How you use a StyleSheet is:
 ```
 const styles = StyleSheet.create({
   style1: {
@@ -65,9 +67,9 @@ Now you can give `style1` to one component and `style2` to a different component
 
 To give a style to a component we use the following syntax: `style={styles.style1}`. 
 
-For example, in our basic app we write `<View style={styles.container}` to apply the style of container to the View box.
+For example, in our basic app we write `<View style={styles.container}` to apply the style name `container` to the given View box. Now the box takes on all the properties defined in `styles.container`. If we say that the background color of `container` should be blue, the View box will have a blue color.
 
-# Styling
+# Next module
 
-Now let's go into some detail on what these styles are!
+You might be wondering what the styles in container actually mean. What is `flex'? And what is `align center`? In the next module let's go into more detail on styling and how we apply it!
 
