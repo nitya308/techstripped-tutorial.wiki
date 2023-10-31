@@ -106,6 +106,8 @@ const functionWithNoName = (fruit) => {
 ```
 Each time, this function is called with a different fruit as map loops over the array.
 
+### Practice and more examples
+
 Here's a link with some examples. Practice with this and make sure you're confortable looping over arrays.
 
 This even works with arrays of objects! For example:
