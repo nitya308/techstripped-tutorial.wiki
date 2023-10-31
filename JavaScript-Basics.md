@@ -65,7 +65,7 @@ OR
 ```
 console.log(bar['name']).
 ```
-**Play around with [this codepen](https://codepen.io/Nitya-3908/pen/XWOdxax)*! Create some objects and print their properties.
+**Play around with [this codepen](https://codepen.io/Nitya-3908/pen/XWOdxax)! Create some objects and print their properties.**
 
 ## Some special functions
 
