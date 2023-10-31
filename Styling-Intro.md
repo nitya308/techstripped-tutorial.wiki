@@ -25,7 +25,7 @@ This changes the color of a border of a box.
 ```
 borderColor: 'black'
 ```
-This is usually used in conjunction with `borderWidth:` because by default, any box has a border width of 0. This means that the border is invisible. In our example we have:
+This is usually used in conjunction with `borderWidth` because by default, any box has a border width of 0. This means that the border is invisible. In our example we have:
 ```
 borderWidth: 4,
 borderColor: '#20232a', // this is a hex code for a shade of blue
