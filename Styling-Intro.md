@@ -30,3 +30,23 @@ This is usually used in conjunction with `borderWidth` because by default, any b
 borderWidth: 4,
 borderColor: '#20232a', // this is a hex code for a shade of blue
 ```
+
+# Fonts
+
+This changes how text is displayed.
+
+## Family
+## Size
+## Weight
+
+# Layout
+Margin
+Padding
+Width
+Height
+
+# Flexboxes
+
+
+
+
