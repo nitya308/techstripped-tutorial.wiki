@@ -30,11 +30,24 @@ These are the most fundamental component for building an app. Think of a view as
 </View>
 ```
 
+This format is called using "tags". `<View>` is the opening tag and `</View>` is the closing tag. Anything in between is whatever we want to put inside the view box.
+
+
 ## Text
 This is something that holds any text inside it. The syntax is:
 ```
 <Text>Hello, world!</Text>
 ```
+
+Similarly, this also uses tags. `<Text>` is the opening tag and `</Text>` is the closing tag. Anything in between is whatever words we want to display. 
+
+Often times, we'll put text inside of a view box. For example in our[basic app](https://snack.expo.dev/@nitya308/basic-app-1) we have,
+```
+    <View>
+      <Text>Hello, world!</Text>
+    </View>
+```
+
 
 ## Stylesheet
 A style sheet helps us add styling to any another components. The syntax is:
