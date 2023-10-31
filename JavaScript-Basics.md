@@ -1,5 +1,3 @@
-# JavaScript Basics
-
 ## Functions in JavaScript
 
 Here's an example of a function in JavaScript
