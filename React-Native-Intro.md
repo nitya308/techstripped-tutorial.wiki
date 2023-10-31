@@ -8,4 +8,44 @@ At the DALI Lab, we use **Expo Go**, a really cool tool which helps us bundle an
 
 [Here's](https://snack.expo.dev/@nitya308/183aa1) a really basic Expo Go app. Let's break it down!
 
-`App.tsx` is the main scree 
+`App.tsx` is the main screen of the map. This is your homepage- from here you link other screens and build out your app.
+
+For this tutorial we'll work with just this one screen. Let's go over the elements on it.
+
+# Components
+
+React Native works on a components system! This means that there is a library of UI components (boxes, text boxes) etc available to you to use. Think of these components as different types of bricks available to you to build a building.
+
+[Here](https://reactnative.dev/docs/components-and-apis#basic-components) are some common components used in React Native
+
+<img width="500" alt="Screen Shot 2023-10-30 at 10 18 03 PM" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/4ed50b0c-ff0f-4965-abfc-c950a9d327ff">
+
+Let's go over them!
+
+# View
+These are the most fundamental component for building an app. Think of a view as a box! It can have anything else inside it, more boxes, text or anything else!
+```
+<View>
+  {other content inside the box}
+</View>
+```
+
+# Text
+This is something that holds any text inside it. The syntax is:
+```
+<Text>Hello, world!</Text>
+```
+
+# Stylesheet
+A style sheet helps us add styling to any another components. The syntax is:
+```
+const styles = StyleSheet.create({
+  style1: {
+    your styles are written here
+  },
+  style2: {
+    write different styles here
+  }
+})
+```
+Now you can give `style1` to one component and `style2` to a different component.
