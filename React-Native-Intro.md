@@ -41,7 +41,7 @@ This is something that holds any text inside it. The syntax is:
 
 Similarly, this also uses tags. `<Text>` is the opening tag and `</Text>` is the closing tag. Anything in between is whatever words we want to display. 
 
-Often times, we'll put text inside of a view box. For example in our[basic app](https://snack.expo.dev/@nitya308/basic-app-1) we have,
+Often times, we'll put text inside of a view box. For example in our [basic app](https://snack.expo.dev/@nitya308/basic-app-1) we have,
 ```
     <View>
       <Text>Hello, world!</Text>
