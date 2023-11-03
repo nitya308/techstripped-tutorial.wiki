@@ -106,17 +106,40 @@ Now we get into layout- this is how elements are arranged and spaced on the page
 
 This is space around an element on the outside. It's usually specified in pixels.
 
+Example: `margin: 24`
+
+You can also specify top, bottom, right and left margins separately.
+
+Example:
+```
+marginTop: 24,
+marginRight: 30,
+marginBottom: 5,
+marginLeft: 10,
+```
+
 ## Padding
 
 This is space inside an element. 
+
+Example: `padding: 24`
 
 ## Exercise
 Change the margin and padding of the boxes in the app. See how it affects where the boxes are placed.
 
 ## Width
 
+Sometimes you can specify the width of items on a page! It can be hardcoded in pixels but more commonly, we use percentage.
+
+Example: `width: "50%"`. This means that this box will occupy 50% of the available space on the screen horizontally.
+
 ## Height
 
+Similarly you can specify height in percentages or as a number. Note that % values are specified in double quotes and numbers are not. It's quite rare to use percentage for height! We prefer hardcoding this because screen lengths can vary.
+
+Example: `height: 200` or `height: "20%". 
+
+I recommend trying out both these styles in the example.
 
 # Flexboxes
 
