@@ -81,9 +81,9 @@ This is how the font looks without and with this style applied.
 
 ## Size
 
-This changes how big the font is.
+This changes how big the font is. It usually ranges from 10 to 50.
 
-`fontSize: 30`
+Example: `fontSize: 30`
 
 ## Weight
 
@@ -100,11 +100,23 @@ In the sample, change up the font in the second text box however you want.
 
 # Layout
 
-Now we get into layout- this is how 
-Margin
-Padding
-Width
-Height
+Now we get into layout- this is how elements are arranged and spaced on the page! This includes things like space inside a box, space around a box, the width and height of components and alignments.
+
+## Margin
+
+This is space around an element on the outside. It's usually specified in pixels.
+
+## Padding
+
+This is space inside an element. 
+
+## Exercise
+Change the margin and padding of the boxes in the app. See how it affects where the boxes are placed.
+
+## Width
+
+## Height
+
 
 # Flexboxes
 
