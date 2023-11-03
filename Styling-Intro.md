@@ -64,6 +64,8 @@ borderColor: '#20232a', // this is a hex code for a shade of blue
 ## Exercise
 In our [example](https://snack.expo.dev/@nitya308/styling-tutorial), we've used some colors for different boxes. Play around with it and change the text color or the background and border color of some of the boxes. Add a border to `box2` and change the font size and color of the text in the second box as well.
 
+<hr>
+
 # Fonts
 
 This changes how text is displayed. Here are some common properties!
@@ -97,6 +99,8 @@ Example: `fontWeight: "600"`
 ## Exercise
 
 In the sample, change up the font in the second text box however you want.
+
+<hr>
 
 # Layout
 
@@ -139,10 +143,52 @@ Similarly you can specify height in percentages or as a number. Note that % valu
 
 Example: `height: 200` or `height: "20%". 
 
-I recommend trying out both these styles in the example.
+I recommend trying out adding both these styles in the example app.
+
+<hr>
 
 # Flexboxes
 
+This is a really cool feature of web and mobile design. Flexbox is a tool used to organize elements in rows and columns. 
+
+[Here's](https://snack.expo.dev/@nitya308/flexbox-tutorial) an example for how it works. I've created 3 orange boxes and we're going to organize them into rows or columns using flex.
+
+If you want to put elements in rows or columns using flexbox, you need a container first!. In this example, we created a style called `container`. Here are some properties it needs:
+
+### flexDirection
+This decides which direction we want to stack items in! By default the flex direction is `column`. This means that any boxes inside this element will be stacked in columns. In my example, I've stacked my boxes in rows. 
+
+The two options are:
+`flexDirection: 'row'` or `flexDirection: 'column'`
+
+### gap
+This specifies how much gap we want between elements in our row or column. Usualy between 1 and 10 units.
+
+Example: `gap: 10`
+
+### justifyContent
+
+### alignItems
+
+
+### flex
+
+Notice that the container has `flex: 1`. This means that this container will occupy all the available space in it's row or column.
+
+If you have three elements in a row with `flex: 1`, each element will occupy 1/3rd of the space. 
+
+If you have two elements in a row with `flex: 1` and `flex: 2`, there are 3 total units of space. The first box will take up 1 unit and the second box will take up 2 units.
+
+[Here's](https://snack.expo.dev/@nitya308/flex-example-1) an example to understand this. Play around with different flex values. 
+Note: this example assigns styles to boxes inline instead of using `Stylesheet`. This is not recommended but it's useful sometimes. Here you can quickly change the flex numbers and see what happens.
+
+
+Here are some properties you will use:
+
+
+### Justify-content
+### Align-items
+### Gap
 
 
 
