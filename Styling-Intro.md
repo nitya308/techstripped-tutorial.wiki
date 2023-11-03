@@ -61,7 +61,8 @@ borderWidth: 4,
 borderColor: '#20232a', // this is a hex code for a shade of blue
 ```
 
-In our [example](https://snack.expo.dev/@nitya308/styling-tutorial), we've used some colors for different boxes. Play around with it and change the text color or  the background and border color of some of the boxes.
+## Exercise
+In our [example](https://snack.expo.dev/@nitya308/styling-tutorial), we've used some colors for different boxes. Play around with it and change the text color or the background and border color of some of the boxes. Add a border to `box2` and change the font size and color of the text in the second box as well.
 
 # Fonts
 
