@@ -1,6 +1,6 @@
 Let's talk about StyleSheets and how to make elements in a screen look the way you want them to!
 
-[Here's](https://snack.expo.dev/@nitya308/styling-tutorial) the same basic app with some styling added to it!
+[Here's](https://snack.expo.dev/@nitya308/styling-tutorial) the same basic app with some styling added to it! I added two boxes (View components) inside the main View and added some Text within each box.
 
 I'll break down the different types of styles used in it in this section
 
