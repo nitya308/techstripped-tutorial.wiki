@@ -186,10 +186,3 @@ Note: this example assigns styles to boxes inline instead of using `Stylesheet`.
 
 Here are some properties you will use:
 
-
-### Justify-content
-### Align-items
-### Gap
-
-
-
