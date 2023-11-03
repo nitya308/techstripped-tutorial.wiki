@@ -34,7 +34,9 @@ Now `style1` and `style2` are different styles that can be applied to any compon
 
 # Colors
 
-You can apply colors to different elements on your screens. You can specify basic colors in words- 'red', 'blue', 'green' etc or use hex codes which are 6 digit codes that represent a color. You can generate them [here](https://htmlcolorcodes.com/).
+You can apply colors to different elements on your screens. 
+
+You can specify basic colors in words- 'red', 'blue', 'green' etc or use hex codes which are 6 digit codes that represent a color. You can generate them [here](https://htmlcolorcodes.com/).
 
 ## Background Color
 This changes the entire background color of a box
@@ -43,7 +45,7 @@ backgroundColor: 'red',
 ```
 
 ## Color (text color)
-This changes the color of any text inside a given element. Best used within `<Text>` components.
+This changes the color of any text inside a given element. It only works for `<Text>` components, so make sure that when you use this style, it's always assigned to a `<Text>` component.
 ```
 color: 'white',
 ```
@@ -58,6 +60,8 @@ This is usually used in conjunction with `borderWidth` because by default, any b
 borderWidth: 4,
 borderColor: '#20232a', // this is a hex code for a shade of blue
 ```
+
+In our [example](https://snack.expo.dev/@nitya308/styling-tutorial), we've used some colors. Play around with it and change the text color or  the background and border color of some of the boxes.
 
 # Fonts
 
