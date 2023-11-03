@@ -4,6 +4,35 @@ Let's talk about StyleSheets and how to make elements in a screen look the way y
 
 I'll break down the different types of styles used in it in this section
 
+# How to write styles
+
+Just a reminder from our last module that in React Native, we use the component called `Stylesheet` to apply styles
+
+This is how we use it:
+
+```
+import {StyleSheet} from 'react-native';
+```
+Creating a stylesheet looks like this:
+
+```
+const styles = StyleSheet.create({
+  style1: {
+    backgroundColor: 'yellow',
+    borderColor: '#20232a',
+    fontSize: 30,
+  },
+  style2: {
+    write different styles here
+  }
+})
+```
+You'll see this format used in the [example](https://snack.expo.dev/@nitya308/styling-tutorial). Each style that you write is a pair with the name of the property such as `backgroundColor` and the value such as `yellow`.
+
+Now `style1` and `style2` are different styles that can be applied to any components. Practice adding your own styles to the example code as you go through this section.
+
+# Some Important Styles
+
 # Colors
 
 You can apply colors to different elements on your screens. You can specify basic colors in words- 'red', 'blue', 'green' etc or use hex codes which are 6 digit codes that represent a color. You can generate them [here](https://htmlcolorcodes.com/).
