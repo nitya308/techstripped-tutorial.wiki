@@ -154,7 +154,7 @@ This is a really cool feature of web and mobile design. Flexbox is a tool used t
 
 [Here's](https://snack.expo.dev/@nitya308/flexbox-tutorial) an example for how it works. I've created 3 orange boxes and we're going to organize them into rows or columns using flex.
 
-If you want to put elements in rows or columns using flexbox, you need a container first!. In this example, we created a style called `container`. Here are some properties it needs:
+If you want to put elements in rows or columns using flexbox, you need a **container** first!. In this example, we created a style called `container`. Here are some properties it needs:
 
 ### flexDirection
 This decides which direction we want to stack items in! By default the flex direction is `column`. This means that any boxes inside this element will be stacked in columns. In my example, I've stacked my boxes in rows. 
@@ -169,7 +169,30 @@ Example: `gap: 10`
 
 ### justifyContent
 
+This specifies how elements are arranged along the primary axis. Primary axis just means the primary direction. So if it's a row, the primary axis is the horizontal one. If the flexDirection is column, the primary axis is vertical.
+
+Here are the options for justifyContent
+
+* `flex-start`: (default value) this pushes everything to the start of the axis
+
+* `flex-end`: this pushes everything to the end
+
+* `center`: this puts items in the center
+
+* `space-between`: maximize space between children
+
+* `space-around`: maximizes space around children
+
+* `space-evenly`: puts equal space between and around children
+
 ### alignItems
+
+This specifies how elements are arranged along the perpendicular axis. This is just the axis opposite to the flex direction. So if it's a row, the perpendicular axis is the vertical one. If the flexDirection is column, the primary axis is horizontal.
+
+This has the same options as justifyContent!
+
+These can be tricky concepts to visualize so here's a game to help you get familiar with them: https://flexboxfroggy.com/
+
 
 
 ### flex
