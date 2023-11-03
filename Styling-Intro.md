@@ -66,13 +66,41 @@ In our [example](https://snack.expo.dev/@nitya308/styling-tutorial), we've used 
 
 # Fonts
 
-This changes how text is displayed.
+This changes how text is displayed. Here are some common properties!
 
 ## Family
+
+There are different font families that change how the text looks.
+![63f902d89a33f739556ce7bf_6390a12427069c6f46bc3dee_font-1](https://github.com/nitya308/techstripped-tutorial/assets/64368452/f4bf951c-9337-4427-9eb4-9dda14d4f40e)
+
+Here's an example: `fontFamily: 'serif'`
+This is how the font looks without and with this style applied.
+
+<img width="287" alt="Screen Shot 2023-11-03 at 3 59 14 PM" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/c7a56b06-eea8-4003-98d5-7f9cf564774a">
+<img width="288" alt="Screen Shot 2023-11-03 at 3 59 05 PM" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/a982b1ec-91bc-4ff7-be8f-a8f0ca3c7a5c">
+
 ## Size
+
+This changes how big the font is.
+
+`fontSize: 30`
+
 ## Weight
 
+This changes how bold the font is. Values usually range from "100" to "900".
+
+Example: `fontWeight: "600"`
+
+<img width="286" alt="Screen Shot 2023-11-03 at 4 02 52 PM" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/d4cb2637-6e78-4e46-8f4f-4b7e174e1efb">
+<img width="289" alt="Screen Shot 2023-11-03 at 4 02 44 PM" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/c6bf9780-9fbc-4637-8118-42a57827992e">
+
+## Exercise
+
+In the sample, change up the font in the second text box however you want.
+
 # Layout
+
+Now we get into layout- this is how 
 Margin
 Padding
 Width
