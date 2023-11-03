@@ -31,6 +31,7 @@ You'll see this format used in the [example](https://snack.expo.dev/@nitya308/st
 
 Now `style1` and `style2` are different styles that can be applied to any components. Practice adding your own styles to the example code as you go through this section.
 
+<hr>
 
 # Colors
 
