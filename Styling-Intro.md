@@ -227,7 +227,8 @@ Let's say you were designing this UI:
 
 Ecah box here inside the container would have `flex:1`. Since each box has `flex: 1` and there are 3 boxes in a row, they each occupy 1/3rd of the space.
 
-<img width="220" alt="Screen Shot 2023-11-03 at 10 15 00 PM" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/a263c0a5-595e-449a-a2cf-42abbf278749">
+<img width="220" alt="Screen Shot 2023-11-03 at 10 15 00 PM" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/787fcc91-e8bb-4d9c-85f7-cb6d189a839b">
+
 
 # Additional Cool styles
 
