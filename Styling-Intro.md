@@ -191,21 +191,21 @@ This specifies how elements are arranged along the perpendicular axis. This is j
 
 This has the same options as justifyContent!
 
-These can be tricky concepts to visualize so here's a game to help you get familiar with them: https://flexboxfroggy.com/
-
-
+[Here's](https://flexboxfroggy.com/) a game to help you get familiar with these concepts and practice!
 
 ### flex
 
-Notice that the container has `flex: 1`. This means that this container will occupy all the available space in it's row or column.
+Notice that the container has `flex: 1`. This means that this container will occupy all the available space in it's column.
+
+The property `flex` helps you decide how much space each element in a row or column will occupy if the element has no fixed width or height.
 
 If you have three elements in a row with `flex: 1`, each element will occupy 1/3rd of the space. 
 
 If you have two elements in a row with `flex: 1` and `flex: 2`, there are 3 total units of space. The first box will take up 1 unit and the second box will take up 2 units.
 
 [Here's](https://snack.expo.dev/@nitya308/flex-example-1) an example to understand this. Play around with different flex values. 
+
 Note: this example assigns styles to boxes inline instead of using `Stylesheet`. This is not recommended but it's useful sometimes. Here you can quickly change the flex numbers and see what happens.
 
 
-Here are some properties you will use:
 
