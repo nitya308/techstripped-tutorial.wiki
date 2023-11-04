@@ -220,7 +220,7 @@ If you have three elements in a row with `flex: 1`, each element will occupy 1/3
 
 If you have two elements in a row with `flex: 1` and `flex: 2`, there are 3 total units of space. The first box will take up 1 unit and the second box will take up 2 units.
 
-## Additional Cool styles
+# Additional Cool styles
 
 Here are some really cool additional properties:
 
