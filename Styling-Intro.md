@@ -165,22 +165,17 @@ This decides which direction we want to stack items in! By default the flex dire
 
 The two options are:
 `flexDirection: 'row'` or `flexDirection: 'column'`
-<p align="center">
-<img width="200" alt="Screen Shot 2023-11-03 at 8 32 42 PM" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/05313ac3-ea4f-460e-8135-f640b37a0cae">
-&nbsp; &nbsp; &nbsp; &nbsp;
-<img width="200" alt="Screen Shot 2023-11-03 at 8 32 31 PM" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/6f9c1040-1233-41df-9d1d-853ae5c0ba9c">
-</p>
-<p align="center">
-With flexDirection: column
-&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;
-With flexDirection: row
-</p>
+
+![Untitled Notebook-2 2](https://github.com/nitya308/techstripped-tutorial/assets/64368452/f48bb1a9-1919-440a-8601-b0186772d650)
 
 
 ### gap
 This specifies how much gap we want between elements in our row or column. Usualy between 1 and 10 units.
 
 Example: `gap: 10`
+
+![Untitled Notebook-3](https://github.com/nitya308/techstripped-tutorial/assets/64368452/d7b16ad4-78ec-45f7-9fc0-4401a032c164)
+
 
 ### justifyContent
 
