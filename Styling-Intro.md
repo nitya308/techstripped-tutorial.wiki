@@ -208,17 +208,26 @@ This has the same options as justifyContent!
 
 [Here's](https://flexboxfroggy.com/) a game to help you get familiar with these concepts and practice!
 
+
 ## the flex property
 
 This is a propoerty typically assigned to child elements (elements inside a container). It decides how much space each element in a row or column will occupy if you don't want to specify a fixed height!
 
-Notice that the container has `flex: 1`. This means that this container will occupy all the available space in it's column. Since it is the only thing in its column, it occupies a 100% of the screen!
+Notice that our container in the example above has `flex: 1`. This means that this container will occupy all the available space in it's column. Since it is the only thing in its column, it occupies a 100% of the height of the screen!
 
 [Here's](https://snack.expo.dev/@nitya308/flex-example-1) an example where child elements have different flex values. Play around with different flex values. 
 
 If you have three elements in a row with `flex: 1`, each element will occupy 1/3rd of the space. This is really helpful when you're trying to create a layout where you have many elements that need to be of equal width.
 
 If you have two elements in a row with `flex: 1` and `flex: 2`, there are 3 total units of space. The first box will take up 1 unit and the second box will take up 2 units.
+
+Let's say you were designing this UI:
+
+<img width="220" alt="Screen Shot 2023-11-03 at 10 15 00 PM" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/60d2c664-8dcf-4d22-bf48-35ad7a09bba1">
+
+Ecah box here inside the container would have `flex:1`. Since each box has `flex: 1` and there are 3 boxes in a row, they each occupy 1/3rd of the space.
+
+<img width="220" alt="Screen Shot 2023-11-03 at 10 15 00 PM" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/a263c0a5-595e-449a-a2cf-42abbf278749">
 
 # Additional Cool styles
 
