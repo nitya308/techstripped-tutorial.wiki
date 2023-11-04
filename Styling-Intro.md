@@ -160,24 +160,22 @@ This is a really cool feature of web and mobile design. Flexbox is a tool used t
 
 If you want to put elements in rows or columns using flexbox, you need a **container** first!. In this example, we created a style called `container`. Here are some properties it needs:
 
-### flexDirection
+## flexDirection
 This decides which direction we want to stack items in! By default the flex direction is `column`. This means that any boxes inside this element will be stacked in columns. In my example, I've stacked my boxes in rows. 
 
 The two options are:
 `flexDirection: 'row'` or `flexDirection: 'column'`
 
-![Untitled Notebook-2 2](https://github.com/nitya308/techstripped-tutorial/assets/64368452/f48bb1a9-1919-440a-8601-b0186772d650)
+<img width="500" alt="align" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/f48bb1a9-1919-440a-8601-b0186772d650">
 
-
-### gap
+## gap
 This specifies how much gap we want between elements in our row or column. Usualy between 1 and 10 units.
 
 Example: `gap: 10`
 
-![Untitled Notebook-3](https://github.com/nitya308/techstripped-tutorial/assets/64368452/d7b16ad4-78ec-45f7-9fc0-4401a032c164)
+<img width="400" alt="align" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/d7b16ad4-78ec-45f7-9fc0-4401a032c164">
 
-
-### justifyContent
+## justifyContent
 
 This specifies how elements are arranged along the primary axis. Primary axis just means the primary direction. So if it's a row, the primary axis is the horizontal one. If the flexDirection is column, the primary axis is vertical.
 
@@ -195,27 +193,42 @@ Here are the options for justifyContent
 
 * `space-evenly`: puts equal space between and around children
 
-### alignItems
+<img width="600" alt="align" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/e6756630-87f9-497f-97be-403c2f1cc680">
+
+## alignItems
 
 This specifies how elements are arranged along the perpendicular axis. This is just the axis opposite to the flex direction. So if it's a row, the perpendicular axis is the vertical one. If the flexDirection is column, the primary axis is horizontal.
 
 This has the same options as justifyContent!
 
+<img width="600" alt="align" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/f8290b0a-3cfb-4341-b359-8318a03ac89b">
+
+
+### A fun game to practice
+
 [Here's](https://flexboxfroggy.com/) a game to help you get familiar with these concepts and practice!
 
-### flex
+## the flex property
 
-Notice that the container has `flex: 1`. This means that this container will occupy all the available space in it's column.
+This is a propoerty typically assigned to child elements (elements inside a container). It decides how much space each element in a row or column will occupy if you don't want to specify a fixed height!
 
-The property `flex` helps you decide how much space each element in a row or column will occupy if the element has no fixed width or height.
+Notice that the container has `flex: 1`. This means that this container will occupy all the available space in it's column. Since it is the only thing in its column, it occupies a 100% of the screen!
 
-If you have three elements in a row with `flex: 1`, each element will occupy 1/3rd of the space. 
+[Here's](https://snack.expo.dev/@nitya308/flex-example-1) an example where child elements have different flex values. Play around with different flex values. 
+
+If you have three elements in a row with `flex: 1`, each element will occupy 1/3rd of the space. This is really helpful when you're trying to create a layout where you have many elements that need to be of equal width.
 
 If you have two elements in a row with `flex: 1` and `flex: 2`, there are 3 total units of space. The first box will take up 1 unit and the second box will take up 2 units.
 
-[Here's](https://snack.expo.dev/@nitya308/flex-example-1) an example to understand this. Play around with different flex values. 
+## Additional Cool styles
 
-Note: this example assigns styles to boxes inline instead of using `Stylesheet`. This is not recommended but it's useful sometimes. Here you can quickly change the flex numbers and see what happens.
+Here are some really cool additional properties:
+
+Test them out by adding them to a box and see what they do!
+
+* borderRadius
+* shadowColor and shadowOpacity
+* textAlign (use this on a <Text> component)
 
 
 
