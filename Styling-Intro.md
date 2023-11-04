@@ -133,6 +133,8 @@ This is space inside an element.
 
 Example: `padding: 24`
 
+<img width="286" alt="Screen Shot 2023-11-03 at 4 02 52 PM" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/f02c7c22-d2aa-4369-b82f-a1753b9b48cc">
+
 ## Exercise
 Change the margin and padding of the boxes in the app. See how it affects where the boxes are placed.
 
