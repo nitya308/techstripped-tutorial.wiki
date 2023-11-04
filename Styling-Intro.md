@@ -2,7 +2,11 @@ Let's talk about StyleSheets and how to make elements in a screen look the way y
 
 [Here's](https://snack.expo.dev/@nitya308/styling-tutorial) the same basic app with some styling added to it! I added two boxes (View components) inside the main View and added some Text within each box.
 
-I'll break down the different types of styles used in it in this section
+
+<img width="200" alt="Screen Shot 2023-11-03 at 8 29 08 PM" src="https://github.com/nitya308/techstripped-tutorial/assets/64368452/4fb90c56-400b-4ccf-a9cf-0b2902f9b87f">
+
+
+We'll break down the different types of styles used in this app in this section!
 
 # How to write styles
 
